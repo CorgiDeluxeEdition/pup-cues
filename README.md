@@ -6,13 +6,15 @@
 
 Pup Cues
 
-Last updated 2026-12-19
+Last updated 2026-12-21
+
+<strong>In short:</strong> the developer does not receive what you record about your dog, and the app does not use the camera or microphone. Sync through your own iCloud is off until you choose it.
 
 ### What the app uses
 
 Pup Cues stores the names, words, meanings, gestures, sketches and notes you enter so you can find, edit and practice them offline. It remembers appearance preferences and local review prompt history. There is no app account, advertising, tracking, developer analytics or third-party SDK. The developer does not receive your saved library.
 
-Optional spoken playback sends only the cue word to the device’s system voice. No audio is recorded or saved. The app does not request access to your microphone, camera, photos, contacts or location. You control playback in Practice.
+Optional spoken playback sends only the cue word to the device’s system voice. No audio is recorded or saved. You can add your own photos with Apple’s photo picker, which shares only the pictures you choose. Pup Cues keeps small copies with your library. They are included in backups, in iCloud sync if you turn it on, and in a sitter PDF when you include them. The app does not use your microphone, camera, contacts or location. You control playback in Practice.
 
 ### Sharing and services
 
