@@ -6,29 +6,41 @@
 
 Pup Cues
 
-Last updated 2026-12-21
+Last updated 2026-12-23
 
-<strong>In short:</strong> the developer does not receive what you record about your dog, and the app does not use the camera or microphone. Sync through your own iCloud is off until you choose it.
+<strong>In short:</strong> what you write about your dog stays on your device and in your own device backup. It goes elsewhere only if you share it, save a backup file or turn on iCloud sync. The developer sees none of it.
 
-### What the app uses
+### What the app keeps
 
-Pup Cues stores the names, words, meanings, gestures, sketches and notes you enter so you can find, edit and practice them offline. It remembers appearance preferences and local review prompt history. There is no app account, advertising, tracking, developer analytics or third-party SDK. The developer does not receive your saved library.
+Pup Cues stores what you enter: your pets’ names and looks, cue words, what they mean, hand signals, sketches, photos and their short notes, which cues are still learning, private notes, words not to say, and the note for the sitter. It also keeps the dogs other people sent you, with the sender’s name if there was one. And it remembers your choices: the colors, the paper size, the name you type as sender, and how often you finished something, so that Apple’s question for a rating comes rarely. All of this is on your device. If you back up your device with iCloud or a computer, that backup includes it.
 
-Optional spoken playback sends only the cue word to the device’s system voice. No audio is recorded or saved. You can add your own photos with Apple’s photo picker, which shares only the pictures you choose. Pup Cues keeps small copies with your library. They are included in backups, in iCloud sync if you turn it on, and in a sitter PDF when you include them. The app does not use your microphone, camera, contacts or location. You control playback in Practice.
+### Photos and voice
+
+A photo is added only when you choose one in Apple’s photo picker, so the app never sees the rest of your library. It keeps a smaller copy without location or camera details.
+
+When you tap <strong>Hear the cue</strong>, your device’s own voice says the cue word. Nothing is recorded. The app asks for no permission: it does not use your camera, microphone, contacts or location.
 
 ### Sharing and services
 
-Storage is local by default. Full Access lets you turn on private iCloud sync in Settings. When you confirm, your library including notes, sketches, samples and deletion markers can sync through Apple’s iCloud Drive. An account marker helps the app avoid merging across accounts. Turn off sync to stop new transfers. Your device may also be covered by system backups under your own Apple settings.
+The PDF for the sitter shows the pet’s name and drawing, the cues you picked with their signals, and the extras you leave on: the photo, the words not to say and your note. Private notes are on it only if you add them, one by one. <strong>Copy cues as text</strong> puts the cues of one dog on the clipboard, with private notes, the words not to say and the note for the sitter.
 
-Apple handles the optional one-time purchase, restorations and any system review prompt. The app checks purchase status through StoreKit. Apple’s services are covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
+The file made by <strong>Send to a phone</strong> holds one dog: its name, photo and look, its cues with signals and photos, the words not to say, the sitter note and the name you typed as sender. Private notes are in it only if you switch them on. A dog somebody sends you is kept apart from your own, is not synced or put in your backup files, and can be removed at any time. A backup file holds all your pets with photos and private notes, and anyone who has it can read it. These files go to the apps and people you choose.
 
-The sitter PDF contains the selected pet’s name, chosen cue words, meanings, gestures and illustrations. Notes are excluded unless you add them individually. Check the preview before sharing. A full backup includes all profiles, private notes and deletion records. Keep backups private. Files go to the apps or people you select and their privacy practices apply.
+Apple handles purchases and restores. Pup Cues has no account, no ads, no tracking and no server.
+
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
+
+### Optional sync with your own iCloud
+
+Sync is off until you turn it on in Settings, with Full Access. Then your pets with their cues, sketches, photos and private notes, and what you deleted, are stored in your own private iCloud. We cannot see any of it. Turning sync off keeps both copies. If the iCloud account changes, sync stops until you turn it on again.
+
+Sync puts edits from several devices together, even if one of them was offline. For that, the file in your iCloud carries a random short name and a count for each of your devices. While sync is on, the app also keeps the state of the last sync on this device, and a copy of it in your own device backup, so that a new phone can go on from there. Earlier wordings of pets you changed stay on this device alone, for up to 60 days. A pet you delete is removed from there at the next sync. An identifier Apple gives apps for this device is kept here too, to notice when your data was moved to a new phone. None of this reaches the developer.
 
 ### Keeping and deleting data
 
-Your profiles remain until you edit, replace or remove them. Temporary undo information can last until the session ends. Deleted profile identifiers and deletion times can remain to prevent older copies from restoring removed pets. A recovery copy is kept only when you choose to save a damaged library. Discard a prepared backup in Settings when finished.
+Your pets stay until you delete them. For a deleted pet or cue the app keeps only its internal number and the time, so that another device does not bring it back. <strong>Delete all saved data</strong> in About &amp; Privacy removes your pets, the dogs sent to you, photos and choices from this device. With <strong>Also delete the iCloud copy</strong> it removes the copy in your iCloud too. If iCloud cannot be reached, <strong>Retry iCloud Deletion</strong> stays in Settings, or choose <strong>Keep iCloud Copy</strong>.
 
-In <strong>Settings → About &amp; Privacy</strong> choose <strong>Delete all saved data</strong> to clear local records, preferences, recovery copies and temporary app exports. Check the iCloud option to also remove the associated cloud file. A pending cloud deletion retains enough information to retry with the original account. Deleting only local data leaves existing iCloud files in place. Other devices, system backups, shared copies, exported files, Apple purchase history and public support posts are separate. Remove those copies where they are stored.
+If the saved file is damaged, the app sets a copy aside only when you choose to start empty, and deletes it with everything else. Backup files, PDFs, dogs you sent and earlier device backups are yours to delete.
 
 ### This website and support
 
